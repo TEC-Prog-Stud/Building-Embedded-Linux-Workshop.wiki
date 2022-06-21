@@ -6,7 +6,7 @@ Et lidt simplere system til at lave distro'er, end Yocto.
 Jeg kigger på <https://buildroot.org/downloads/manual/manual.html#_buildroot_quick_start>
 * uzip tar ? 
 * installer afhængigheder
-  - se
+  - se <https://buildroot.org/downloads/manual/manual.html#requirement-mandatory>
   - `sudo apt install libncurses-dev`
 
 
