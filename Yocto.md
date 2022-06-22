@@ -5,6 +5,9 @@ Et helt system til at bygge linux distributioner til embeddede linux'er.
 ## Kilder
 <https://www.yoctoproject.org/>
 
+### Blog / tutorials
+* <https://kickstartembedded.com/>
+   * <https://kickstartembedded.com/2021/12/19/yocto-part-1-a-definitive-introduction/>
 
 
 ### Bøger (bog)
