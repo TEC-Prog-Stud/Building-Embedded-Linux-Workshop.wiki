@@ -14,7 +14,7 @@ Se wiki'en [[Om meta-raspberrypi]]
 
 ### Bøger (bog)
 * Mastering Embedded Linux Programming - Third Edition <https://www.packtpub.com/product/mastering-embedded-linux-programming-third-edition/9781789530384>
-* Yocto for Raspberry Pi <https://www.packtpub.com/product/yocto-for-raspberry-pi/9781785281952>
+* (Obs, ældre version: `dunfell`) Yocto for Raspberry Pi <https://www.packtpub.com/product/yocto-for-raspberry-pi/9781785281952>
    - code <https://github.com/packtpublishing/yocto-for-raspberry-pi>
 
 ### YouTube
