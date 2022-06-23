@@ -2,7 +2,7 @@ Yocto ser meget lovende ud...
 
 Et helt system til at bygge linux distributioner til embeddede linux'er.
 
-Se wiki'en [om meta-raspberrypi] 
+Se wiki'en [[Om meta-raspberrypi]] 
 
 ## Kilder
 <https://www.yoctoproject.org/>
