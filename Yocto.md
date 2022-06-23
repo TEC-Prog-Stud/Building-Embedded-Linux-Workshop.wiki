@@ -8,7 +8,7 @@ Et helt system til at bygge linux distributioner til embeddede linux'er.
 ### Blog / tutorials
 * <https://kickstartembedded.com/>
    * <https://kickstartembedded.com/2021/12/19/yocto-part-1-a-definitive-introduction/>
-
+* <https://www.instructables.com/Building-GNULinux-Distribution-for-Raspberry-Pi-Us/>
 
 ### Bøger (bog)
 * Mastering Embedded Linux Programming - Third Edition <https://www.packtpub.com/product/mastering-embedded-linux-programming-third-edition/9781789530384>
@@ -21,3 +21,7 @@ Et helt system til at bygge linux distributioner til embeddede linux'er.
 
 ### Podcast
 * <https://tmpdir.org/009/>
+
+
+## Noget andet...
+* <https://www.instructables.com/Making-Tiny-Mac-Mini-VMac-for-Raspberry-Pi-Zero/>
