@@ -8,7 +8,9 @@ Der er et _layer_ til raspberry pi til yocto, som hedder meta-raspberrypi
 
 ## tuts
 
-*
+* https://www.instructables.com/Building-GNULinux-Distribution-for-Raspberry-Pi-Us/
+* Yocto for Raspberry Pi https://www.packtpub.com/product/yocto-for-raspberry-pi/9781785281952
+   * code https://github.com/packtpublishing/yocto-for-raspberry-pi
 
 # sensehat
 
